@@ -172,3 +172,4 @@ dialog{border:0;padding:0;margin:auto;max-width:96vw;max-height:92vh;background:
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{body::after,.nav,.dock,.bar{display:none}}
+@media(min-width:1001px) and (max-height:780px){.hero{min-height:560px;padding-top:88px;padding-bottom:30px}.hero h1{font-size:min(10.6vw,17.6vh);margin-block:14px 20px}}
