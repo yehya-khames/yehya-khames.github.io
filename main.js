@@ -61,5 +61,11 @@ const once=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)retu
 }),{threshold:.2});
 if(!calm)$('.c,.bars,.four,.head h2,.exp h2,.faq h2,.about h2,.talk h2,.work h2,.case h1').forEach(e=>once.observe(e));
 
+/* cairo time, next to the floating button and in the mobile bar */
+const cks=$('.ck'),fmt=new Intl.DateTimeFormat('en-US',{timeZone:'Africa/Cairo',hour:'numeric',minute:'2-digit'});
+(function tick(){const n=new Date,t='Cairo · '+fmt.format(n);cks.forEach(c=>c.textContent=t);setTimeout(tick,60050-n%60000)})();
+document.querySelector('.clock').hidden=false;
+const fl=document.querySelector('.float');new IntersectionObserver(e=>fl.classList.toggle('off',e[0].isIntersecting)).observe(document.querySelector('footer'));
+
 nav.classList.toggle('on',scrollY>40);kick();
 }
