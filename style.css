@@ -123,7 +123,7 @@ details p{max-width:62ch;color:var(--soft);padding-bottom:28px}
 .talk dl{position:relative;width:min(100%,560px);border-top:1px solid var(--line)}.talk dl div{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line)}.talk dt{color:#f7ddd0}.talk dd a{display:block;padding:12px 0;font-size:18px;letter-spacing:-.025em}.talk dd a:hover{text-decoration:underline;text-underline-offset:5px}
 .talk .pic{position:absolute;right:3vw;bottom:0;height:min(88%,800px);aspect-ratio:628/1100}.talk .pic{-webkit-mask:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent);mask:linear-gradient(90deg,transparent 0,#000 16%,#000 84%,transparent)}.talk .low{position:relative;display:grid;gap:34px;justify-items:start}
 .talk .btn{background:var(--ink);color:var(--bone)}.talk .btn:hover{background:#000}.talk .btn.q{background:transparent}
-footer{display:flex;justify-content:space-between;gap:12px 30px;flex-wrap:wrap;padding:26px var(--gut)}footer a:hover{color:var(--bone)}
+footer{display:flex;justify-content:space-between;gap:12px 30px;flex-wrap:wrap;padding:26px var(--gut)}.fl{display:flex;gap:28px}.fl a{padding:12px 0;margin:-12px 0;text-decoration:underline;text-underline-offset:5px;text-decoration-color:var(--line)}footer a:hover{color:var(--bone)}
 .dock{display:none}
 
 /* case */
