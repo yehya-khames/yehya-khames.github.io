@@ -203,3 +203,5 @@ dialog{border:0;padding:0;margin:auto;max-width:96vw;max-height:92vh;background:
 .pin .stage .card{min-height:min(290px,40vh);margin:0;transform-origin:50% 100%;will-change:transform}.pin .stage .card:nth-child(3){min-height:min(340px,47vh)}
 .pin .stage .card:hover{margin:0;padding-bottom:54px}.pin .stage .sil{height:112%;top:6%}
 }
+
+.jobs .src{display:inline-block;margin-left:8px;white-space:nowrap}@media(max-width:680px){.jobs .src{margin:8px 0 0;display:table}}
